@@ -126,7 +126,7 @@ public class DepartmentDAO {
 			e.printStackTrace();
 		}
 		
-		// 
+		// Create a new department
 		String insertQuery = "INSERT INTO department(name) VALUES(?);";
 		try(PreparedStatement ps = this.connection.prepareStatement(
 				insertQuery, Statement.RETURN_GENERATED_KEYS))
