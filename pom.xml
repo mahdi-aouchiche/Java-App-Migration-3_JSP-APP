@@ -18,6 +18,14 @@
 	  <artifactId>mysql-connector-java</artifactId>
 	  <version>8.0.28</version>
 	</dependency>
+	
+    <!-- Servlet API for Tomcat 9 and earlier -->
+    <dependency>
+      <groupId>javax.servlet</groupId>
+      <artifactId>javax.servlet-api</artifactId>
+      <version>4.0.1</version>
+      <scope>provided</scope>
+    </dependency>
   </dependencies>
 	
   <build>
